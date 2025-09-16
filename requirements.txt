@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+transformers
+sentence-transformers
+faiss-cpu
+pypdf
+langchain_groq
+numpy==1.26.4
+python-dotenv
