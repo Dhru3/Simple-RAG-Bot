@@ -1,4 +1,4 @@
-# GroqRAG-Chatbot
+# Simple RAG-Chatbot
 
 A Streamlit-powered Retrieval-Augmented Generation (RAG) chatbot that leverages Groq's Llama-3 model to answer questions based on your own PDF documents.
 
